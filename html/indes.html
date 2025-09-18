@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Te amo Kathe — De parte de Alex</title>
+
+  <!-- Fuente romántica -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffdee9 0%, #b5fffc 100%);
+      font-family: 'Great Vibes', cursive;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 {
+      font-size: 60px;
+      color: #ff4d6d;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.25);
+      text-align: center;
+      margin: 10px 0;
+    }
+
+    p {
+      font-size: 28px;
+      color: #333;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .collage {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      max-width: 950px;
+      padding: 20px;
+      background: rgba(255,255,255,0.7);
+      border-radius: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      position: relative;
+    }
+
+    .collage img {
+      width: 100%;
+      height: auto;
+      border-radius: 18px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .collage img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Corazones decorativos */
+    .heart {
+      position: absolute;
+      color: #ff4d6d;
+      font-size: 30px;
+      animation: float 4s infinite ease-in-out;
+    }
+
+    .heart:nth-child(1) { top: -15px; left: -15px; }
+    .heart:nth-child(2) { top: -15px; right: -15px; animation-delay: 1s; }
+    .heart:nth-child(3) { bottom: -15px; left: -15px; animation-delay: 2s; }
+    .heart:nth-child(4) { bottom: -15px; right: -15px; animation-delay: 3s; }
+
+    @keyframes float {
+      0%   { transform: translateY(0); opacity: 1; }
+      50%  { transform: translateY(-10px); opacity: 0.7; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Te amo, Katherin para siempre ❤️</h1>
+  <p>siempre estaras en mi corazoncito :3 con amor alitho</p>
+
+  <div class="collage">
+    <span class="heart">❤️</span>
+    <span class="heart">❤️</span>
+    <span class="heart">❤️</span>
+    <span class="heart">❤️</span>
+
+    <img src="img/foto1.jpg.jpg">
+    <img src="img/foto2.jpg.jpg">
+    <img src="img/foto3.jpg.jpg">
+  </div>
+</body>
+</html>
